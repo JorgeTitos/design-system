@@ -1,0 +1,114 @@
+{
+  "color": {
+    "purple": {
+      "400": {
+        "$type": "color",
+        "$value": "#ae60eb"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#9d3fe7"
+      },
+      "600": {
+        "$type": "color",
+        "$value": "#8a2fd1"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#6a17ab"
+      },
+      "800": {
+        "$type": "color",
+        "$value": "#602093"
+      }
+    },
+    "gray": {
+      "50": {
+        "$type": "color",
+        "$value": "#f5f3f7"
+      },
+      "100": {
+        "$type": "color",
+        "$value": "#e5e0eb"
+      },
+      "200": {
+        "$type": "color",
+        "$value": "#d9d1e0"
+      },
+      "300": {
+        "$type": "color",
+        "$value": "#d4d2d5"
+      },
+      "500": {
+        "$type": "color",
+        "$value": "#aba7af"
+      },
+      "700": {
+        "$type": "color",
+        "$value": "#4b3a5a"
+      },
+      "900": {
+        "$type": "color",
+        "$value": "#1a141f"
+      }
+    },
+    "white": {
+      "$type": "color",
+      "$value": "#ffffff"
+    },
+    "blue": {
+      "700": {
+        "$type": "color",
+        "$value": "#0f0bab"
+      }
+    },
+    "red": {
+      "500": {
+        "$type": "color",
+        "$value": "#d51a52"
+      }
+    },
+    "orange": {
+      "500": {
+        "$type": "color",
+        "$value": "#ff9500"
+      }
+    },
+    "green": {
+      "500": {
+        "$type": "color",
+        "$value": "#00b998"
+      }
+    }
+  },
+  "font": {
+    "family": {
+      "base": {
+        "$type": "fontFamily",
+        "$value": "Poppins"
+      }
+    },
+    "weight": {
+      "light": {
+        "$type": "fontWeight",
+        "$value": 300
+      },
+      "regular": {
+        "$type": "fontWeight",
+        "$value": 400
+      },
+      "medium": {
+        "$type": "fontWeight",
+        "$value": 500
+      },
+      "semibold": {
+        "$type": "fontWeight",
+        "$value": 600
+      },
+      "bold": {
+        "$type": "fontWeight",
+        "$value": 700
+      }
+    }
+  }
+}

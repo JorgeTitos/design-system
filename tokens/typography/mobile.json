@@ -1,0 +1,104 @@
+{
+  "typography": {
+    "heading": {
+      "h1": {
+        "size": {
+          "$type": "dimension",
+          "$value": "29px"
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": "36px"
+        },
+        "weight": {
+          "$type": "fontWeight",
+          "$value": "{font.weight.semibold}"
+        }
+      },
+      "h2": {
+        "size": {
+          "$type": "dimension",
+          "$value": "22px"
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": "28px"
+        },
+        "weight": {
+          "$type": "fontWeight",
+          "$value": "{font.weight.semibold}"
+        }
+      },
+      "h3": {
+        "size": {
+          "$type": "dimension",
+          "$value": "19px"
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": "24px"
+        },
+        "weight": {
+          "$type": "fontWeight",
+          "$value": "{font.weight.bold}"
+        }
+      },
+      "h4": {
+        "size": {
+          "$type": "dimension",
+          "$value": "16px"
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": "20px"
+        },
+        "weight": {
+          "$type": "fontWeight",
+          "$value": "{font.weight.bold}"
+        }
+      }
+    },
+    "body": {
+      "l": {
+        "size": {
+          "$type": "dimension",
+          "$value": "20px"
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": "28px"
+        }
+      },
+      "m": {
+        "size": {
+          "$type": "dimension",
+          "$value": "18px"
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": "24px"
+        }
+      },
+      "s": {
+        "size": {
+          "$type": "dimension",
+          "$value": "16px"
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": "24px"
+        }
+      },
+      "xs": {
+        "size": {
+          "$type": "dimension",
+          "$value": "14px"
+        },
+        "line-height": {
+          "$type": "dimension",
+          "$value": "20px"
+        }
+      }
+    }
+  }
+}

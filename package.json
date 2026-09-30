@@ -1,0 +1,13 @@
+{
+  "name": "design-tokens",
+  "version": "0.1.0",
+  "description": "Tokens del design system exportados desde Figma y transformados con Style Dictionary",
+  "type": "module",
+  "private": true,
+  "scripts": {
+    "build": "node build.js"
+  },
+  "devDependencies": {
+    "style-dictionary": "^4.4.0"
+  }
+}

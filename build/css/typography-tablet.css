@@ -1,0 +1,24 @@
+@media (max-width: 1024px) {
+  :root {
+    --typography-heading-h1-size: 32px;
+    --typography-heading-h1-line-height: 40px;
+    --typography-heading-h1-weight: var(--font-weight-medium);
+    --typography-heading-h2-size: 24px;
+    --typography-heading-h2-line-height: 32px;
+    --typography-heading-h2-weight: var(--font-weight-medium);
+    --typography-heading-h3-size: 22px;
+    --typography-heading-h3-line-height: 28px;
+    --typography-heading-h3-weight: var(--font-weight-semibold);
+    --typography-heading-h4-size: 18px;
+    --typography-heading-h4-line-height: 24px;
+    --typography-heading-h4-weight: var(--font-weight-bold);
+    --typography-body-l-size: 20px;
+    --typography-body-l-line-height: 28px;
+    --typography-body-m-size: 18px;
+    --typography-body-m-line-height: 24px;
+    --typography-body-s-size: 16px;
+    --typography-body-s-line-height: 24px;
+    --typography-body-xs-size: 14px;
+    --typography-body-xs-line-height: 20px;
+  }
+}
