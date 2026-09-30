@@ -1,0 +1,11 @@
+.overlay { position: fixed; inset: 0; z-index: 100; background: var(--color-bg-overlay); }
+.drawer { position: absolute; display: flex; flex-direction: column; background: var(--color-bg-page); box-shadow: var(--shadow-lg); padding: var(--space-32); outline: none; }
+.right, .left { top: 0; bottom: 0; width: min(440px, 100%); }
+.right { right: 0; } .left { left: 0; }
+.top, .bottom { left: 0; right: 0; max-height: 80vh; }
+.top { top: 0; } .bottom { bottom: 0; }
+.close { position: absolute; top: var(--space-16); right: var(--space-16); display: inline-flex; border: 0; background: none; padding: var(--space-4); cursor: pointer; color: var(--color-text-tertiary); }
+.close:hover { color: var(--color-text-primary); }
+.title { margin: 0 0 var(--space-12); font-size: var(--typography-heading-h4-size); line-height: var(--typography-heading-h4-line-height); font-weight: var(--typography-heading-h4-weight); }
+.content { flex: 1; overflow-y: auto; font-size: var(--typography-body-m-size); font-weight: var(--font-weight-light); color: var(--color-text-secondary); }
+.footer { display: flex; justify-content: flex-end; gap: var(--space-16); margin-top: var(--space-24); }

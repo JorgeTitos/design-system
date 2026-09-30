@@ -1,0 +1,7 @@
+.tag { display: inline-flex; align-items: center; gap: var(--space-8); border-radius: var(--radius-xs); background: var(--color-bg-subtle); color: var(--color-text-primary); white-space: nowrap; }
+.S { padding: var(--space-4) var(--space-8); font-size: var(--typography-body-xs-size); line-height: var(--typography-body-xs-line-height); }
+.M { padding: var(--space-8) var(--space-12); font-size: var(--typography-body-s-size); line-height: var(--typography-body-s-line-height); font-weight: var(--font-weight-light); }
+.L { padding: var(--space-8) var(--space-16); font-size: var(--typography-body-m-size); line-height: var(--typography-body-m-line-height); font-weight: var(--font-weight-light); }
+.icon { color: var(--color-text-tertiary); }
+.remove { display: inline-flex; border: 0; padding: 0; background: none; color: var(--color-text-secondary); cursor: pointer; }
+.remove:hover { color: var(--color-status-error); }

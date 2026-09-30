@@ -1,0 +1,3 @@
+.banner { display: flex; align-items: center; gap: var(--space-32); flex-wrap: wrap; width: 100%; max-width: 795px; padding: var(--space-24) var(--space-40); background: var(--color-bg-page); border-radius: var(--radius-md); box-shadow: var(--shadow-md); }
+.art { flex-shrink: 0; }
+.text { flex: 1; min-width: 220px; margin: 0; font-size: var(--typography-body-xs-size); line-height: var(--typography-body-xs-line-height); color: var(--color-text-primary); }

@@ -19,8 +19,19 @@ para cambiar un valor de diseño: el cambio se hace en Figma y se sincroniza.
 6. Haz commit con un mensaje que explique el porqué del cambio y súbelo a `main`.
 7. Si una colección nueva aparece en Figma, pregunta cómo nombrarla antes de inventar una ruta.
 
+## Cómo generar pantallas o código con este sistema
+- Importa los componentes desde `src/index.ts`. **No crees botones, inputs, modales, etc. nuevos**: usa los existentes y sus props.
+- Lista de componentes y variantes: `src/components/*/*.stories.tsx` (cada historia es un ejemplo de uso correcto).
+- Correspondencia de nombres Figma → código: Toggler→Toggle, Rate→Rating, Sidebar→Drawer, Bullet→Bullets,
+  Input/Dropdown (Type=Dropdown)→Select, Drag and drop→FileDrop, Document→FileItem, Reply→Comment, Reply field→ReplyField.
+- Formularios: siempre `label` en Input/Select/Textarea; errores con la prop `error` (no con texto suelto).
+- Una sola acción principal por pantalla: `<Button variant="main">`; el resto `secondary` o `text`.
+- Iconos: `<Icon name="…" />` con los nombres de la historia Foundations/Iconos. No importes librerías de iconos externas.
+- Desajustes conocidos entre Figma y código: `docs/informe-figma-vs-codigo.md`.
+
 ## Reglas de uso de los tokens (para quien genere código o pantallas)
 - Usa solo tokens semánticos (`--color-text-primary`, `--color-bg-action-default`), nunca primitivos (`--color-gray-900`).
-- Espaciados con `--space-*` y radios con `--radius-*`. No escribas píxeles sueltos.
+- Espaciados con `--space-*`, radios con `--radius-*`, sombras con `--shadow-*`. No escribas píxeles sueltos.
+- Texto de apoyo (placeholders, fechas, metadatos): `--color-text-tertiary`. Nunca uses un token de borde como color de texto.
 - Titulares con `--typography-heading-*`; el tamaño se adapta solo a Tablet y Mobile.
 - Todos los estados hover de un mismo elemento oscurecen un paso en la escala (500 → 600).

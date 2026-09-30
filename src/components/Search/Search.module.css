@@ -1,0 +1,7 @@
+.wrap { position: relative; width: 100%; }
+.box { border-radius: var(--radius-xs); }
+.icon { color: var(--color-text-tertiary); }
+.results { position: absolute; z-index: 20; top: calc(100% + var(--space-4)); left: 0; right: 0; list-style: none; margin: 0; padding: var(--space-4) 0; background: var(--color-bg-page); border-radius: var(--radius-sm); box-shadow: var(--shadow-md); }
+.item { padding: var(--space-8) var(--space-12); font-size: var(--typography-body-xs-size); cursor: pointer; }
+.item:hover { background: var(--color-bg-action-default); color: var(--color-text-on-brand); }
+.empty { padding: var(--space-12); font-size: var(--typography-body-xs-size); color: var(--color-text-secondary); }

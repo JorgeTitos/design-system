@@ -1,0 +1,13 @@
+.line { display: flex; align-items: center; gap: var(--space-8); width: 100%; --c: var(--color-bg-action-default); }
+.completed { --c: var(--color-status-success); }
+.error { --c: var(--color-status-error); }
+.lineTrack { flex: 1; height: 4px; border-radius: var(--radius-full); background: var(--color-divider-default); overflow: hidden; }
+.M .lineTrack { height: 8px; }
+.lineBar { height: 100%; background: var(--c); border-radius: inherit; transition: width .3s; }
+.percent { font-size: var(--typography-body-xs-size); font-weight: var(--font-weight-semibold); color: var(--c); min-width: 4ch; }
+.statusIcon { color: var(--c); }
+.circle { position: relative; display: inline-flex; --c: var(--color-bg-action-default); }
+.bg { fill: none; stroke: var(--color-divider-default); }
+.bar { fill: none; stroke: var(--c); transition: stroke-dashoffset .3s; }
+.center { position: absolute; inset: 0; display: flex; align-items: center; justify-content: center; color: var(--c); font-weight: var(--font-weight-semibold); font-size: var(--typography-heading-h3-size); }
+.big { font-size: var(--typography-heading-h2-size); }

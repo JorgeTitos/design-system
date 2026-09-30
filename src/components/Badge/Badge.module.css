@@ -1,0 +1,11 @@
+.wrap { position: relative; display: inline-flex; }
+.badge { display: inline-flex; align-items: center; justify-content: center; border-radius: var(--radius-full); color: var(--color-text-on-brand); font-size: 10px; line-height: 1; font-weight: var(--font-weight-semibold); background: var(--c); font-variant-numeric: tabular-nums; }
+.error { --c: var(--color-status-error); }
+.warning { --c: var(--color-status-warning); }
+.success { --c: var(--color-status-success); }
+.processing { --c: var(--color-bg-action-default); }
+.dot { width: 8px; height: 8px; }
+.count { min-width: 16px; height: 16px; padding: 0 var(--space-4); }
+.outlined { box-shadow: 0 0 0 2px var(--color-bg-page); }
+.positioned { position: absolute; top: 0; right: 0; transform: translate(40%, -40%); }
+.status { display: inline-flex; align-items: center; gap: var(--space-8); font-size: var(--typography-body-s-size); font-weight: var(--font-weight-light); color: var(--color-text-primary); }

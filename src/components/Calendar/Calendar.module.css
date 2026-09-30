@@ -1,0 +1,17 @@
+.calendar { width: 339px; max-width: 100%; padding: var(--space-16) var(--space-20); background: var(--color-bg-page); border-radius: var(--radius-sm); box-shadow: var(--shadow-md); }
+.header { display: flex; align-items: center; justify-content: space-between; margin-bottom: var(--space-12); }
+.nav { display: inline-flex; border: 0; background: none; padding: var(--space-4); cursor: pointer; color: var(--color-text-secondary); }
+.nav:hover { color: var(--color-text-action-default); }
+.title { border: 0; background: none; font: inherit; font-size: var(--typography-body-s-size); color: var(--color-text-primary); cursor: pointer; text-transform: capitalize; }
+.title:disabled { cursor: default; }
+.grid { display: grid; grid-template-columns: repeat(7, 1fr); gap: var(--space-4) 0; }
+.weekday { text-align: center; font-size: var(--typography-body-xs-size); color: var(--color-text-tertiary); text-transform: capitalize; padding-bottom: var(--space-4); }
+.day { height: 32px; border: 0; background: none; font: inherit; font-size: var(--typography-body-xs-size); color: var(--color-text-primary); border-radius: var(--radius-xs); cursor: pointer; font-variant-numeric: tabular-nums; }
+.day:hover { background: var(--color-bg-subtle); }
+.outside { color: var(--color-text-tertiary); }
+.today { font-weight: var(--font-weight-semibold); }
+.inRange { background: color-mix(in srgb, var(--color-bg-action-default) 15%, transparent); border-radius: 0; }
+.selected, .selected:hover { background: var(--color-bg-action-default); color: var(--color-text-on-brand); }
+.cells { display: grid; grid-template-columns: repeat(3, 1fr); gap: var(--space-12) var(--space-8); }
+.cell { height: 32px; border: 0; background: none; font: inherit; font-size: var(--typography-body-xs-size); color: var(--color-text-primary); border-radius: var(--radius-xs); cursor: pointer; text-transform: capitalize; }
+.cell:hover { background: var(--color-bg-subtle); }

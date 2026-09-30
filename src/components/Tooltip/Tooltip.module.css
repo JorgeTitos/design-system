@@ -1,0 +1,18 @@
+.wrap { position: relative; display: inline-flex; }
+.tip { position: absolute; z-index: 50; padding: var(--space-8) var(--space-16); background: var(--color-bg-page); color: var(--color-text-primary); border-radius: var(--radius-xs); box-shadow: var(--shadow-md); font-size: var(--typography-body-xs-size); line-height: var(--typography-body-xs-line-height); white-space: nowrap; opacity: 0; pointer-events: none; transition: opacity .15s; }
+.open { opacity: 1; }
+.tip::after { content: ''; position: absolute; width: 10px; height: 10px; background: inherit; transform: rotate(45deg); }
+.top, .top_start, .top_end { bottom: calc(100% + 10px); }
+.bottom, .bottom_start, .bottom_end { top: calc(100% + 10px); }
+.top, .bottom { left: 50%; translate: -50% 0; }
+.top_start, .bottom_start { left: 0; }
+.top_end, .bottom_end { right: 0; }
+.top::after, .top_start::after, .top_end::after { bottom: -5px; }
+.bottom::after, .bottom_start::after, .bottom_end::after { top: -5px; }
+.top::after, .bottom::after { left: calc(50% - 5px); }
+.top_start::after, .bottom_start::after { left: var(--space-16); }
+.top_end::after, .bottom_end::after { right: var(--space-16); }
+.left { right: calc(100% + 10px); top: 50%; translate: 0 -50%; }
+.right { left: calc(100% + 10px); top: 50%; translate: 0 -50%; }
+.left::after { right: -5px; top: calc(50% - 5px); }
+.right::after { left: -5px; top: calc(50% - 5px); }

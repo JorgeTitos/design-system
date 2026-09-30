@@ -1,0 +1,7 @@
+.dots { display: inline-flex; gap: var(--space-8); align-items: center; --c: var(--color-bg-action-default); --off: var(--color-divider-default); }
+.dark { --c: var(--color-bg-page); --off: color-mix(in srgb, var(--color-bg-page) 45%, transparent); color: var(--color-text-on-brand); }
+.dot { width: 8px; height: 8px; padding: 0; border: 0; border-radius: var(--radius-full); background: var(--off); cursor: pointer; transition: width .2s, background-color .2s; }
+.active { width: 24px; background: var(--c); }
+.numbers { font-size: var(--typography-body-l-size); color: var(--color-text-secondary); font-variant-numeric: tabular-nums; }
+.numbers strong { font-weight: var(--font-weight-regular); color: var(--color-text-primary); }
+.dark.numbers, .dark.numbers strong { color: var(--color-text-on-brand); }

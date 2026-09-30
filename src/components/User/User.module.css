@@ -1,0 +1,5 @@
+.user { display: inline-flex; align-items: center; gap: var(--space-8); }
+.text { display: flex; flex-direction: column; min-width: 0; }
+.name { font-size: var(--typography-body-s-size); line-height: var(--typography-body-s-line-height); color: var(--color-text-primary); }
+.S .name { font-size: var(--typography-body-xs-size); line-height: var(--typography-body-xs-line-height); }
+.info { font-size: var(--typography-body-xs-size); line-height: var(--typography-body-xs-line-height); color: var(--color-text-secondary); }

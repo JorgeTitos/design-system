@@ -1,0 +1,7 @@
+.nav { display: inline-flex; align-items: center; gap: var(--space-8); }
+.page, .arrow { border: 0; background: none; cursor: pointer; font: inherit; }
+.page { min-width: 24px; padding: 0 var(--space-4); font-size: var(--typography-body-s-size); font-weight: var(--font-weight-light); color: var(--color-text-primary); font-variant-numeric: tabular-nums; }
+.page:hover { color: var(--color-text-action-default); }
+.current { font-weight: var(--font-weight-semibold); color: var(--color-text-action-default); }
+.arrow { display: inline-flex; color: var(--color-text-action-default); padding: var(--space-4); }
+.ellipsis { color: var(--color-text-primary); }

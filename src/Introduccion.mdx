@@ -1,0 +1,27 @@
+import { Meta } from '@storybook/blocks';
+
+<Meta title="Introducción" />
+
+# Design system
+
+Librería de componentes React construida a partir del design system de Figma.
+
+## Cómo está montado
+
+1. **Figma es la fuente de verdad.** Las variables de Figma (colores, tipografía, espaciado, radios, sombras) se exportan a `tokens/` en formato W3C DTCG.
+2. **Style Dictionary** convierte los tokens en variables CSS (`build/css`), JS y JSON.
+3. **Los componentes** (`src/components`) solo usan variables CSS semánticas: nunca colores ni medidas escritos a mano.
+4. **Storybook** documenta cada componente con sus variantes, igual que las propiedades de Figma.
+
+## Reglas
+
+- Usa tokens semánticos (`--color-text-primary`), nunca primitivos (`--color-gray-900`).
+- Espaciado con `--space-*`, radios con `--radius-*`, sombras con `--shadow-*`.
+- Cada componente indica en su descripción de qué componente de Figma sale.
+- Para cambiar un valor visual: cámbialo en Figma y pide a Claude «sincroniza los tokens».
+
+## Secciones
+
+- **Foundations**: colores, tipografía, espaciado, radios, sombras e iconos.
+- **Componentes**: básicos, formularios, imagen, datos, navegación y feedback.
+- **Accesibilidad**: la pestaña *Accessibility* de cada historia comprueba contraste, etiquetas y roles.

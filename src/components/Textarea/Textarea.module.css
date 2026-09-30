@@ -1,0 +1,3 @@
+.box { align-items: stretch; }
+.textarea { min-height: 80px; resize: vertical; }
+.count { align-self: flex-end; font-size: var(--typography-body-xs-size); color: var(--color-text-tertiary); }

@@ -1,13 +1,30 @@
 {
-  "name": "design-tokens",
-  "version": "0.1.0",
-  "description": "Tokens del design system exportados desde Figma y transformados con Style Dictionary",
+  "name": "design-system",
+  "version": "0.2.0",
+  "description": "Design system: tokens desde Figma (Style Dictionary) + componentes React documentados en Storybook",
   "type": "module",
   "private": true,
   "scripts": {
-    "build": "node build.js"
+    "build:tokens": "node build.js",
+    "build:icons": "node src/icons/build-icons.mjs",
+    "build": "npm run build:tokens && npm run build:icons",
+    "storybook": "npm run build && storybook dev -p 6006",
+    "build-storybook": "npm run build && storybook build -o storybook-static",
+    "typecheck": "tsc -p ."
   },
   "devDependencies": {
-    "style-dictionary": "^4.4.0"
+    "@storybook/addon-a11y": "8.6",
+    "@storybook/addon-essentials": "8.6",
+    "@storybook/blocks": "8.6",
+    "@storybook/react-vite": "8.6",
+    "@types/react": "^18.3.31",
+    "@types/react-dom": "^18.3.7",
+    "@vitejs/plugin-react": "^4.7.0",
+    "react": "^18.3.1",
+    "react-dom": "^18.3.1",
+    "storybook": "8.6",
+    "style-dictionary": "^4.4.0",
+    "typescript": "^5.9.3",
+    "vite": "^6.4.3"
   }
 }

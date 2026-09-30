@@ -1,0 +1,23 @@
+.scroll { width: 100%; overflow-x: auto; }
+.table { width: 100%; border-collapse: collapse; background: var(--color-bg-page); font-size: var(--typography-body-s-size); color: var(--color-text-primary); }
+.caption { text-align: left; padding: var(--space-12) 0; font-size: var(--typography-heading-h4-size); font-weight: var(--font-weight-bold); }
+th, td { padding: 0 var(--space-16); text-align: left; }
+th { height: 48px; font-weight: var(--font-weight-regular); background: var(--color-bg-subtle); border-bottom: 1px solid var(--color-divider-default); white-space: nowrap; }
+td { font-weight: var(--font-weight-light); border-bottom: 1px solid var(--color-divider-default); }
+.S td { height: 32px; font-size: var(--typography-body-xs-size); }
+.M td { height: 48px; }
+.L td { height: 64px; }
+.striped tbody tr:nth-child(even):not(.expanded) { background: var(--color-bg-subtle); }
+.bordered th + th, .bordered td + td { border-left: 1px solid var(--color-divider-default); }
+tbody tr:hover:not(.expanded) { background: var(--color-bg-subtle); }
+.selectedRow, .selectedRow:hover { background: color-mix(in srgb, var(--color-bg-action-default) 8%, transparent) !important; }
+.narrow { width: 48px; padding-right: 0; }
+.sortBtn { display: inline-flex; align-items: center; gap: var(--space-8); border: 0; background: none; padding: 0; font: inherit; color: inherit; cursor: pointer; }
+.sortIcon { display: inline-flex; flex-direction: column; gap: 1px; color: var(--color-text-tertiary); }
+.up { transform: rotate(180deg); }
+.on { color: var(--color-text-action-default); }
+.expand { display: inline-flex; border: 0; background: none; padding: 0; cursor: pointer; color: var(--color-text-action-default); }
+.chev { transform: rotate(-90deg); transition: transform .15s; }
+.chevOpen { transform: rotate(0); }
+.expanded td { padding: var(--space-24) var(--space-16); background: var(--color-bg-page); color: var(--color-text-secondary); font-size: var(--typography-body-xs-size); }
+.empty { text-align: center; color: var(--color-text-secondary); height: 96px; }

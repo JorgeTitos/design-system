@@ -1,0 +1,12 @@
+import type { Meta, StoryObj } from '@storybook/react';
+import { Select } from './Select';
+const options = [{ value: 'es', label: 'España' }, { value: 'pt', label: 'Portugal' }, { value: 'fr', label: 'Francia' }, { value: 'it', label: 'Italia' }];
+const meta = { title: 'Componentes/Formularios/Select', component: Select, args: { label: 'País', options }, decorators: [(S) => <div style={{ width: 280, minHeight: 260 }}><S /></div>] } satisfies Meta<typeof Select>;
+export default meta;
+type Story = StoryObj<typeof meta>;
+export const Default: Story = {};
+export const Seleccionado: Story = { args: { defaultValue: ['es'] } };
+export const Múltiple: Story = { args: { multiple: true, defaultValue: ['es', 'pt'] } };
+export const ConBuscador: Story = { args: { searchable: true } };
+export const Error: Story = { args: { error: 'Elige un país' } };
+export const Deshabilitado: Story = { args: { disabled: true } };

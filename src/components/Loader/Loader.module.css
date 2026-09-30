@@ -1,0 +1,4 @@
+.loader { position: relative; display: inline-block; flex-shrink: 0; color: var(--color-bg-action-default); }
+.dot { position: absolute; top: 50%; left: 50%; border-radius: var(--radius-full); background: currentColor; transform-origin: center; animation: pulse .8s linear infinite; translate: -50% -50%; }
+@keyframes pulse { 0% { opacity: 1; } 100% { opacity: .2; } }
+@media (prefers-reduced-motion: reduce) { .dot { animation: none; } }

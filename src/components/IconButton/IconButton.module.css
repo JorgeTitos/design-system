@@ -1,0 +1,9 @@
+.iconButton {
+  display: inline-flex; align-items: center; justify-content: center;
+  padding: var(--space-4); border: 0; border-radius: var(--radius-sm);
+  background: transparent; color: var(--color-text-secondary); cursor: pointer;
+  transition: color .15s, background-color .15s;
+}
+.iconButton:hover { color: var(--color-text-action-hover); background: var(--color-bg-subtle); }
+.iconButton:active { color: var(--color-text-action-pressed); }
+.iconButton:disabled { color: var(--color-text-disabled); cursor: not-allowed; background: transparent; }

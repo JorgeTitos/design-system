@@ -1,0 +1,5 @@
+.field { display: flex; flex-direction: column; gap: var(--space-4); width: 100%; }
+.label { font-size: var(--typography-body-s-size); line-height: var(--typography-body-s-line-height); color: var(--color-text-primary); }
+.error, .hint { font-size: var(--typography-body-xs-size); line-height: var(--typography-body-xs-line-height); }
+.error { color: var(--color-status-error); }
+.hint { color: var(--color-text-secondary); }

@@ -1,0 +1,4 @@
+.toggle { position: relative; width: 47px; height: 24px; padding: 0; border: 0; border-radius: var(--radius-full); background: var(--color-divider-default); cursor: pointer; }
+.thumb { position: absolute; top: 2px; left: 2px; display: inline-flex; align-items: center; justify-content: center; width: 20px; height: 20px; border-radius: var(--radius-full); background: var(--color-bg-action-default); color: var(--color-text-on-brand); transition: transform .2s; }
+.dark { background: var(--color-text-primary); }
+.dark .thumb { transform: translateX(23px); }

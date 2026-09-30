@@ -1,0 +1,4 @@
+.button { position: fixed; right: var(--space-32); bottom: var(--space-32); z-index: 40; display: inline-flex; align-items: center; justify-content: center; width: 56px; height: 56px; border: 0; border-radius: var(--radius-full); background: var(--color-bg-page); color: var(--color-text-action-default); box-shadow: var(--shadow-md); cursor: pointer; opacity: 0; pointer-events: none; transition: opacity .2s; }
+.visible { opacity: 1; pointer-events: auto; }
+.static { position: static; }
+.button:hover { color: var(--color-text-action-hover); }

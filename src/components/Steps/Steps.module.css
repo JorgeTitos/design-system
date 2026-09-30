@@ -1,0 +1,20 @@
+.steps { display: flex; list-style: none; margin: 0; padding: 0; }
+.vertical { flex-direction: column; }
+.step { position: relative; flex: 1; display: flex; flex-direction: column; align-items: center; text-align: center; gap: var(--space-8); --c: var(--color-bg-action-default); }
+.vertical .step { flex-direction: row; align-items: flex-start; text-align: left; padding-bottom: var(--space-32); }
+.icon { position: relative; z-index: 1; display: inline-flex; align-items: center; justify-content: center; width: 40px; height: 40px; flex-shrink: 0; border-radius: var(--radius-full); border: 2px solid var(--c); background: var(--color-bg-page); color: var(--c); }
+.S .icon { width: 20px; height: 20px; border-width: 1px; }
+.finish .icon { background: var(--c); color: var(--color-text-on-brand); }
+.wait { --c: var(--color-divider-default); }
+.wait .icon { background: var(--c); color: var(--color-bg-page); }
+.error { --c: var(--color-status-error); }
+.text { display: flex; flex-direction: column; }
+.title { font-size: var(--typography-body-s-size); font-weight: var(--font-weight-light); color: var(--color-text-primary); }
+.desc { font-size: var(--typography-body-xs-size); color: var(--color-text-secondary); }
+.wait .title, .wait .desc { color: var(--color-text-disabled); }
+.error .title, .error .desc { color: var(--color-status-error); }
+.line { position: absolute; top: 20px; left: calc(50% + 28px); right: calc(-50% + 28px); height: 2px; border-radius: var(--radius-full); background: var(--color-divider-default); }
+.S .line { top: 10px; left: calc(50% + 18px); right: calc(-50% + 18px); }
+.vertical .line { top: 48px; bottom: 8px; left: 19px; right: auto; width: 2px; height: auto; }
+.vertical.S .line { top: 26px; left: 9px; }
+.lineDone { background: var(--color-bg-action-default); }

@@ -1,0 +1,3 @@
+.box { width: auto; display: inline-flex; }
+.input { width: 4ch; text-align: center; -moz-appearance: textfield; }
+.input::-webkit-inner-spin-button, .input::-webkit-outer-spin-button { -webkit-appearance: none; }

@@ -1,0 +1,12 @@
+.wrap { display: inline-flex; align-items: center; gap: var(--space-8); cursor: pointer; }
+.input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.track { position: relative; width: 51px; height: 32px; flex-shrink: 0; border-radius: var(--radius-full); background: var(--color-border-default); transition: background-color .2s; }
+.thumb { position: absolute; top: 2px; left: 2px; width: 28px; height: 28px; border-radius: var(--radius-full); background: var(--color-bg-page); box-shadow: var(--shadow-sm); transition: transform .2s; }
+.input:checked + .track { background: var(--color-bg-action-default); }
+.input:checked + .track .thumb { transform: translateX(19px); }
+.input:focus-visible + .track { outline: 2px solid var(--color-border-focus); outline-offset: 2px; }
+.disabled { cursor: not-allowed; }
+.input:disabled + .track { background: var(--color-bg-disabled); }
+.label { font-size: var(--typography-body-xs-size); line-height: var(--typography-body-xs-line-height); color: var(--color-text-primary); }
+.disabled .label { color: var(--color-text-disabled); }
+@media (prefers-reduced-motion: reduce) { .thumb, .track { transition: none; } }

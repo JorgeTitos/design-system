@@ -1,0 +1,5 @@
+.collapse { padding-block: var(--space-12); }
+.header { display: flex; align-items: center; gap: var(--space-12); width: 100%; padding: 0; border: 0; background: none; cursor: pointer; text-align: left; font: inherit; font-size: var(--typography-body-s-size); font-weight: var(--font-weight-bold); color: var(--color-text-primary); }
+.arrow { color: var(--color-text-action-default); transform: rotate(0); transition: transform .2s; }
+.open { transform: rotate(180deg); }
+.content { padding: var(--space-12) 0 0 var(--space-28); font-size: var(--typography-body-xs-size); line-height: var(--typography-body-xs-line-height); color: var(--color-text-secondary); }

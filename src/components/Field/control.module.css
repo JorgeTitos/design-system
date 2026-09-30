@@ -1,0 +1,25 @@
+/* Caja visual compartida por Input, Textarea, NumberInput, Select y Search (Figma: Input/Dropdown) */
+.control {
+  display: flex; align-items: center; gap: var(--space-8);
+  width: 100%; min-height: 44px; padding: var(--space-12);
+  background: var(--color-bg-page);
+  border: 1px solid var(--color-border-subtle); border-radius: var(--radius-xs);
+  color: var(--color-text-primary);
+  font-size: var(--typography-body-xs-size); line-height: var(--typography-body-xs-line-height);
+  transition: border-color .15s, box-shadow .15s;
+}
+.control:hover { border-color: var(--color-border-default); }
+.control:focus-within { border-color: var(--color-border-action-default); box-shadow: var(--shadow-inset); }
+.S { min-height: 30px; padding: var(--space-8) var(--space-12); }
+.invalid, .invalid:hover { border-color: var(--color-status-error); }
+.disabled, .disabled:hover { background: var(--color-bg-disabled); border-color: var(--color-divider-default); color: var(--color-text-secondary); cursor: not-allowed; }
+
+.native {
+  flex: 1; min-width: 0; border: 0; outline: 0; padding: 0; background: transparent;
+  font: inherit; color: inherit;
+}
+.native::placeholder { color: var(--color-text-tertiary); }
+.native:disabled { cursor: not-allowed; }
+.icon { color: var(--color-text-tertiary); display: inline-flex; }
+.iconButton { composes: icon; border: 0; background: none; padding: 0; cursor: pointer; }
+.iconButton:hover { color: var(--color-text-action-default); }

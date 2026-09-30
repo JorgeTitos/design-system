@@ -1,0 +1,10 @@
+import type { Meta, StoryObj } from '@storybook/react';
+import { Steps } from './Steps';
+const items = [{ title: 'Briefing', description: 'Objetivos' }, { title: 'Diseño', description: 'Propuestas' }, { title: 'Desarrollo', description: 'Web en Framer' }, { title: 'Lanzamiento', description: 'Publicación' }];
+const meta = { title: 'Componentes/Datos/Steps', component: Steps, args: { items, current: 1 }, decorators: [(S) => <div style={{ width: 640 }}><S /></div>] } satisfies Meta<typeof Steps>;
+export default meta;
+type Story = StoryObj<typeof meta>;
+export const Horizontal: Story = {};
+export const Vertical: Story = { args: { direction: 'vertical' } };
+export const Pequeño: Story = { args: { size: 'S' } };
+export const ConError: Story = { args: { items: items.map((it, i) => (i === 2 ? { ...it, status: 'error' as const } : it)), current: 2 } };

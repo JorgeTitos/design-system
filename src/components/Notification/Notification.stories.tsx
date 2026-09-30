@@ -1,0 +1,10 @@
+import type { Meta, StoryObj } from '@storybook/react';
+import { Notification } from './Notification';
+const types = ['error', 'warning', 'success', 'info'] as const;
+const text = { error: 'Ha habido un error', warning: 'Revisa los datos', success: 'Guardado correctamente', info: 'Hay una nueva versión' };
+const meta = { title: 'Componentes/Feedback/Notification', component: Notification, args: { children: 'Guardado correctamente', type: 'success', onClose: () => {} } } satisfies Meta<typeof Notification>;
+export default meta;
+type Story = StoryObj<typeof meta>;
+export const Toast: Story = { render: () => <div style={{ display: 'grid', gap: 12, width: 368 }}>{types.map((t) => <Notification key={t} type={t} onClose={() => {}}>{text[t]}</Notification>)}</div> };
+export const Snackbar: Story = { render: () => <div style={{ display: 'grid', gap: 12, width: 368 }}>{types.map((t) => <Notification key={t} type={t} variant="snackbar" title={t === 'info' ? 'Notificación' : t === 'error' ? '¡Error!' : t === 'warning' ? 'Atención' : '¡Hecho!'} onClose={() => {}} actions={t === 'error' ? [{ label: 'Reintentar', onClick: () => {} }, { label: 'Ver detalle', onClick: () => {} }] : undefined}>{text[t]}</Notification>)}</div> };
+export const Banner: Story = { render: () => <div style={{ display: 'grid', gap: 12, width: 480 }}>{types.map((t) => <Notification key={t} type={t} variant="banner" onClose={() => {}}>{text[t]}</Notification>)}</div> };

@@ -1,0 +1,19 @@
+.wrap { display: inline-flex; align-items: center; gap: var(--space-8); cursor: pointer; font-size: var(--typography-body-s-size); line-height: var(--typography-body-s-line-height); color: var(--color-text-primary); }
+.input { position: absolute; opacity: 0; width: 1px; height: 1px; }
+.box {
+  display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0;
+  width: 18px; height: 18px; border-radius: var(--radius-sm);
+  border: 1px solid var(--color-border-default); background: var(--color-bg-page);
+  color: var(--color-text-on-brand); transition: background-color .15s, border-color .15s;
+}
+.mark { opacity: 0; }
+.wrap:hover .box { border-color: var(--color-border-action-default); }
+.input:checked + .box, .input:indeterminate + .box { background: var(--color-bg-action-default); border-color: var(--color-bg-action-default); }
+.input:checked + .box .mark, .input:indeterminate + .box .mark { opacity: 1; }
+.input:focus-visible + .box { outline: 2px solid var(--color-border-focus); outline-offset: 2px; }
+.error + .box { border-color: var(--color-status-error); }
+.error:checked + .box { background: var(--color-status-error); border-color: var(--color-status-error); }
+.disabled { cursor: not-allowed; color: var(--color-text-disabled); }
+.input:disabled + .box { background: var(--color-bg-disabled); border-color: var(--color-bg-disabled); }
+.error:disabled + .box { border-color: var(--color-border-error-subtle); }
+.label { user-select: none; }

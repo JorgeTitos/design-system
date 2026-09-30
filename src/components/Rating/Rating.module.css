@@ -1,0 +1,5 @@
+.rating { display: inline-flex; gap: var(--space-4); }
+.star { position: relative; display: inline-block; }
+.empty { color: var(--color-icon-rating-inactive); }
+.full { position: absolute; inset: 0 auto 0 0; overflow: hidden; color: var(--color-icon-rating-active); }
+.button { border: 0; padding: 0; background: none; cursor: pointer; display: inline-flex; }

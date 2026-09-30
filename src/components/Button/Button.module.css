@@ -1,0 +1,32 @@
+.button {
+  display: inline-flex; align-items: center; justify-content: center;
+  gap: var(--space-8);
+  border: 1px solid transparent; border-radius: var(--radius-sm);
+  font-family: inherit; font-weight: var(--font-weight-regular);
+  cursor: pointer; white-space: nowrap;
+  transition: background-color .15s, border-color .15s, color .15s;
+}
+.full { width: 100%; }
+
+/* Tamaños (Figma: S 28px · M 40px · L 48px) */
+.L { min-height: 48px; padding: var(--space-12) var(--space-52); font-size: var(--typography-body-m-size); line-height: var(--typography-body-m-line-height); }
+.M { min-height: 40px; padding: var(--space-8) var(--space-28); font-size: var(--typography-body-s-size); line-height: var(--typography-body-s-line-height); }
+.S { min-height: 28px; padding: var(--space-4) var(--space-12); font-size: var(--typography-body-xs-size); line-height: var(--typography-body-xs-line-height); }
+
+/* Main */
+.main { background: var(--color-bg-action-default); color: var(--color-text-on-brand); }
+.main:hover { background: var(--color-bg-action-hover); }
+.main:active { background: var(--color-bg-action-pressed); }
+.main:disabled { background: var(--color-bg-disabled); color: var(--color-text-on-brand); cursor: not-allowed; }
+
+/* Secondary */
+.secondary { background: var(--color-bg-page); color: var(--color-text-action-default); border-color: var(--color-border-action-default); }
+.secondary:hover { color: var(--color-text-action-hover); border-color: var(--color-border-action-hover); }
+.secondary:active { color: var(--color-text-action-pressed); border-color: var(--color-border-action-pressed); }
+.secondary:disabled { color: var(--color-text-disabled); border-color: var(--color-border-disabled); cursor: not-allowed; }
+
+/* Text */
+.text { background: transparent; color: var(--color-text-action-default); padding-inline: 0; min-height: auto; padding-block: 0; }
+.text:hover { color: var(--color-text-action-hover); }
+.text:active { color: var(--color-text-action-pressed); }
+.text:disabled { color: var(--color-text-disabled); cursor: not-allowed; }

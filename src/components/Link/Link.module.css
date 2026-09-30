@@ -1,0 +1,8 @@
+.link { color: var(--color-text-link); text-decoration: underline; text-underline-offset: 3px; cursor: pointer; transition: color .15s; }
+.link:hover { color: var(--color-text-link-hover); }
+.link:active { color: var(--color-text-link-pressed); }
+.l { font-size: var(--typography-body-l-size); line-height: var(--typography-body-l-line-height); font-weight: var(--font-weight-regular); }
+.m { font-size: var(--typography-body-m-size); line-height: var(--typography-body-m-line-height); font-weight: var(--font-weight-light); }
+.m_bold { font-size: var(--typography-body-m-size); line-height: var(--typography-body-m-line-height); font-weight: var(--font-weight-regular); }
+.s { font-size: var(--typography-body-s-size); line-height: var(--typography-body-s-line-height); font-weight: var(--font-weight-light); }
+.xs { font-size: var(--typography-body-xs-size); line-height: var(--typography-body-xs-line-height); font-weight: var(--font-weight-regular); }

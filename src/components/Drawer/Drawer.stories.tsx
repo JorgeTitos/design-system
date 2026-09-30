@@ -1,0 +1,10 @@
+import { useState } from 'react';
+import type { Meta, StoryObj } from '@storybook/react';
+import { Drawer } from './Drawer';
+import { Button } from '../Button/Button';
+const meta = { title: 'Componentes/Feedback/Drawer', component: Drawer, args: { open: false, onClose: () => {}, title: 'Filtros' } } satisfies Meta<typeof Drawer>;
+export default meta;
+type Story = StoryObj<typeof meta>;
+const Demo = ({ side }: { side: 'right' | 'bottom' }) => { const [o, setO] = useState(false); return <><Button onClick={() => setO(true)}>Abrir panel</Button><Drawer open={o} side={side} onClose={() => setO(false)} title="Filtros" footer={<><Button variant="secondary" onClick={() => setO(false)}>Cancelar</Button><Button onClick={() => setO(false)}>Aplicar</Button></>}>Contenido del panel</Drawer></>; };
+export const Derecha: Story = { render: () => <Demo side="right" /> };
+export const Abajo: Story = { render: () => <Demo side="bottom" /> };

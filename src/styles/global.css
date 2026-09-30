@@ -1,0 +1,29 @@
+/* Punto de entrada de estilos del sistema: tokens + reset mínimo.
+   La fuente Poppins se carga en el HTML (ver .storybook/preview-head.html) para no bloquear el renderizado. */
+@import '../../build/css/index.css';
+
+*, *::before, *::after { box-sizing: border-box; }
+
+body {
+  margin: 0;
+  font-family: var(--font-family-base), system-ui, sans-serif;
+  font-size: var(--typography-body-s-size);
+  line-height: var(--typography-body-s-line-height);
+  color: var(--color-text-primary);
+  background: var(--color-bg-page);
+  -webkit-font-smoothing: antialiased;
+}
+
+/* Foco visible y consistente en todo el sistema */
+:focus-visible {
+  outline: 2px solid var(--color-border-focus);
+  outline-offset: 2px;
+}
+
+/* Scroll del sistema (Figma: Scroll, grosores 8 y 4). Aplícalo con la clase .ds-scroll o .ds-scroll-thin */
+.ds-scroll, .ds-scroll-thin { scrollbar-color: var(--color-divider-default) transparent; }
+.ds-scroll { scrollbar-width: auto; }
+.ds-scroll-thin { scrollbar-width: thin; }
+.ds-scroll::-webkit-scrollbar { width: 8px; height: 8px; }
+.ds-scroll-thin::-webkit-scrollbar { width: 4px; height: 4px; }
+.ds-scroll::-webkit-scrollbar-thumb, .ds-scroll-thin::-webkit-scrollbar-thumb { background: var(--color-divider-default); border-radius: var(--radius-full); }

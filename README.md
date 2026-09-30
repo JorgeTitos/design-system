@@ -1,36 +1,53 @@
-# Design tokens
+# Design system
 
-Tokens del design system, exportados desde Figma en formato estándar **W3C DTCG** y transformados con **Style Dictionary**.
+Tokens y componentes React del design system. **Figma es la fuente de verdad**; este repositorio es su versión en código.
+
+```
+Figma (variables + componentes)
+   │  «sincroniza los tokens» (Claude + MCP de Figma)
+   ▼
+tokens/*.json  ──Style Dictionary──►  build/css · build/js · build/json
+                                          │
+src/components (React) ◄──────────────────┘   solo usan variables CSS semánticas
+   │
+   ▼
+Storybook (catálogo vivo, documentación y auditoría de accesibilidad)
+```
 
 ## Estructura
 
-```
-tokens/                 ← Copia de las variables de Figma (se regenera, no se edita)
-  primitives.json       Paleta en bruto, fuente y pesos. No se usan directamente.
-  semantic.json         Colores con intención: text, bg, border, status…
-  dimensions.json       Espaciados y radios
-  typography/
-    desktop.json        Tamaños de titulares y cuerpo por modo
-    tablet.json
-    mobile.json
-
-build/                  ← GENERADO. No se edita a mano.
-  css/index.css         Importa este en tus proyectos
-  js/tokens.js          Tokens para JavaScript
-  json/tokens.json      Lista plana, útil para herramientas e IA
-```
+| Carpeta | Qué contiene |
+|---|---|
+| `tokens/` | Variables de Figma en formato W3C DTCG. **No se editan a mano**, se regeneran desde Figma |
+| `build/` | Generado por Style Dictionary. `build/css/index.css` es lo que importan los proyectos |
+| `src/components/` | ≈50 componentes: `Componente.tsx` + `.module.css` + `.stories.tsx` |
+| `src/icons/` | 58 iconos exportados de Figma (`raw.json` → `iconData.ts`) |
+| `src/styles/global.css` | Tokens + reset + foco visible + scroll del sistema |
+| `docs/informe-figma-vs-codigo.md` | Qué no encajaba entre Figma y código y qué decidir |
+| `scripts/figma-export.js` | Exportador de variables y sombras de Figma a DTCG |
 
 ## Uso
 
 ```bash
-npm install      # solo la primera vez
-npm run build    # regenera build/ a partir de tokens/
+npm install          # solo la primera vez
+npm run storybook    # abre el catálogo en http://localhost:6006
+npm run build        # regenera tokens e iconos
+npm run typecheck    # comprueba tipos
 ```
 
-Abre `preview.html` en el navegador para ver los tokens aplicados.
+En un proyecto React:
+
+```tsx
+import './design-system/src/styles/global.css';
+import { Button, Input } from './design-system/src';
+```
+
+Carga la fuente en el HTML:
+`<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">`
 
 ## Reglas
 
-1. **Figma es la fuente de verdad.** Los valores se cambian en las variables de Figma, nunca en `tokens/` a mano.
-2. Para llevar los cambios aquí, se pide a Claude "sincroniza los tokens" (ver `CLAUDE.md`).
-3. En los productos se usan **solo tokens semánticos** (`--color-text-primary`), nunca primitivos (`--color-gray-900`).
+1. **Figma es la fuente de verdad.** Los valores se cambian en Figma; luego se pide a Claude «sincroniza los tokens».
+2. Los componentes usan **solo tokens semánticos** (`--color-text-primary`), nunca primitivos (`--color-gray-900`) ni valores sueltos.
+3. Cada componente dice en su comentario de qué componente de Figma sale.
+4. Antes de subir cambios: `npm run typecheck` y revisar la pestaña *Accessibility* en Storybook.

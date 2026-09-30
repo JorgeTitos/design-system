@@ -1,0 +1,19 @@
+.note { display: flex; align-items: flex-start; gap: var(--space-12); width: 100%; max-width: 368px; padding: var(--space-16); background: var(--color-bg-page); border-radius: var(--radius-sm); box-shadow: var(--shadow-sm); border-left: 3px solid color-mix(in srgb, var(--c) 30%, transparent); --c: var(--color-bg-action-default); }
+.error { --c: var(--color-status-error); }
+.warning { --c: var(--color-status-warning); }
+.success { --c: var(--color-status-success); }
+.info { --c: var(--color-bg-action-default); }
+.icon { display: inline-flex; align-items: center; justify-content: center; flex-shrink: 0; color: var(--c); }
+.snackbar .icon { width: 32px; height: 32px; border-radius: var(--radius-full); background: color-mix(in srgb, var(--c) 18%, transparent); }
+.body { flex: 1; display: flex; flex-direction: column; gap: var(--space-4); min-width: 0; }
+.title { font-size: var(--typography-body-s-size); font-weight: var(--font-weight-bold); color: var(--c); }
+.text { font-size: var(--typography-body-xs-size); line-height: var(--typography-body-xs-line-height); color: var(--color-text-secondary); }
+.toast .text { color: var(--c); }
+.actions { display: flex; gap: var(--space-16); margin-top: var(--space-8); }
+.action { border: 0; background: none; padding: 0; cursor: pointer; font: inherit; font-size: 12px; font-weight: var(--font-weight-semibold); text-transform: uppercase; color: var(--color-text-secondary); }
+.action:hover { color: var(--color-text-primary); }
+.close { display: inline-flex; border: 0; background: none; padding: 0; cursor: pointer; color: var(--color-text-tertiary); }
+.close:hover { color: var(--color-text-primary); }
+.banner { max-width: none; align-items: center; background: var(--c); border-left: 0; border-radius: var(--radius-xs); box-shadow: none; padding: var(--space-8) var(--space-16); }
+.banner .icon, .banner .text, .banner .close { color: var(--color-text-on-brand); }
+.banner.warning .icon, .banner.warning .text, .banner.warning .close { color: var(--color-text-primary); }
