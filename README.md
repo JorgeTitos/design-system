@@ -5,7 +5,7 @@ Tokens del design system, exportados desde Figma en formato estándar **W3C DTCG
 ## Estructura
 
 ```
-tokens/                 ← LA FUENTE DE VERDAD (se edita aquí)
+tokens/                 ← Copia de las variables de Figma (se regenera, no se edita)
   primitives.json       Paleta en bruto, fuente y pesos. No se usan directamente.
   semantic.json         Colores con intención: text, bg, border, status…
   dimensions.json       Espaciados y radios
@@ -31,6 +31,6 @@ Abre `preview.html` en el navegador para ver los tokens aplicados.
 
 ## Reglas
 
-1. En los productos se usan **solo tokens semánticos** (`--color-text-primary`), nunca primitivos (`--color-gray-900`).
-2. Un cambio de valor se hace en `tokens/`, se ejecuta `npm run build` y se sube con un commit que explique el porqué.
-3. Figma y este repositorio deben decir lo mismo. Si cambia uno, cambia el otro.
+1. **Figma es la fuente de verdad.** Los valores se cambian en las variables de Figma, nunca en `tokens/` a mano.
+2. Para llevar los cambios aquí, se pide a Claude "sincroniza los tokens" (ver `CLAUDE.md`).
+3. En los productos se usan **solo tokens semánticos** (`--color-text-primary`), nunca primitivos (`--color-gray-900`).
