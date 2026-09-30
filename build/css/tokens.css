@@ -15,11 +15,16 @@
   --color-gray-500: #aba7af;
   --color-gray-700: #4b3a5a;
   --color-gray-900: #1a141f;
+  --color-gray-900-alpha: rgba(26, 20, 31, 0.8);
   --color-white: #ffffff;
+  --color-blue-600: #1a15d3;
   --color-blue-700: #0f0bab;
+  --color-blue-800: #0f0c9e;
+  --color-red-200: #e8a1b6;
   --color-red-500: #d51a52;
   --color-orange-500: #ff9500;
   --color-green-500: #00b998;
+  --color-yellow-500: #fadb14;
   --font-family-base: Poppins;
   --font-weight-light: 300;
   --font-weight-regular: 400;
@@ -44,6 +49,13 @@
   --radius-md: 8px;
   --radius-lg: 16px;
   --radius-full: 999px;
+  --radius-xs: 2px;
+  --radius-xl: 20px;
+  --shadow-xs: 0px 10px 15px 0px #d3c0d612;
+  --shadow-sm: 0px 8px 16px 0px #3e134d12;
+  --shadow-md: 0px 15px 30px 0px #3e134d17;
+  --shadow-lg: 0px 10px 30px 0px #3e134d78; /** Para ventanas emergentes: modales, dropdowns abiertos, pop-ups. */
+  --shadow-inset: inset 0px 4px 5px 0px #21012608;
   --color-text-primary: var(--color-gray-900);
   --color-text-secondary: var(--color-gray-700);
   --color-text-on-brand: var(--color-white);
@@ -52,6 +64,9 @@
   --color-text-action-hover: var(--color-purple-600);
   --color-text-action-pressed: var(--color-purple-700);
   --color-text-disabled: var(--color-gray-300);
+  --color-text-link-hover: var(--color-blue-600);
+  --color-text-link-pressed: var(--color-blue-800);
+  --color-text-tertiary: var(--color-gray-500);
   --color-bg-page: var(--color-white);
   --color-bg-subtle: var(--color-gray-50);
   --color-bg-disabled: var(--color-gray-300);
@@ -59,14 +74,19 @@
   --color-bg-action-default: var(--color-purple-500);
   --color-bg-action-hover: var(--color-purple-600);
   --color-bg-action-pressed: var(--color-purple-700);
+  --color-bg-overlay: var(--color-gray-900-alpha);
   --color-border-default: var(--color-gray-500);
   --color-border-subtle: var(--color-gray-200);
   --color-border-action-default: var(--color-purple-500);
   --color-border-action-hover: var(--color-purple-600);
   --color-border-action-pressed: var(--color-purple-700);
   --color-border-disabled: var(--color-gray-300);
+  --color-border-error-subtle: var(--color-red-200);
+  --color-border-focus: var(--color-purple-500);
   --color-divider-default: var(--color-gray-100);
   --color-status-error: var(--color-red-500);
   --color-status-warning: var(--color-orange-500);
   --color-status-success: var(--color-green-500);
+  --color-icon-rating-active: var(--color-yellow-500);
+  --color-icon-rating-inactive: var(--color-gray-200);
 }

@@ -1,0 +1,56 @@
+{
+  "shadow": {
+    "xs": {
+      "$type": "shadow",
+      "$value": {
+        "color": "#d3c0d612",
+        "offsetX": "0px",
+        "offsetY": "10px",
+        "blur": "15px",
+        "spread": "0px"
+      }
+    },
+    "sm": {
+      "$type": "shadow",
+      "$value": {
+        "color": "#3e134d12",
+        "offsetX": "0px",
+        "offsetY": "8px",
+        "blur": "16px",
+        "spread": "0px"
+      }
+    },
+    "md": {
+      "$type": "shadow",
+      "$value": {
+        "color": "#3e134d17",
+        "offsetX": "0px",
+        "offsetY": "15px",
+        "blur": "30px",
+        "spread": "0px"
+      }
+    },
+    "lg": {
+      "$type": "shadow",
+      "$value": {
+        "color": "#3e134d78",
+        "offsetX": "0px",
+        "offsetY": "10px",
+        "blur": "30px",
+        "spread": "0px"
+      },
+      "$description": "Para ventanas emergentes: modales, dropdowns abiertos, pop-ups."
+    },
+    "inset": {
+      "$type": "shadow",
+      "$value": {
+        "color": "#21012608",
+        "offsetX": "0px",
+        "offsetY": "4px",
+        "blur": "5px",
+        "spread": "0px",
+        "inset": true
+      }
+    }
+  }
+}

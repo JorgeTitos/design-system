@@ -34,6 +34,18 @@
       "disabled": {
         "$type": "color",
         "$value": "{color.gray.300}"
+      },
+      "link-hover": {
+        "$type": "color",
+        "$value": "{color.blue.600}"
+      },
+      "link-pressed": {
+        "$type": "color",
+        "$value": "{color.blue.800}"
+      },
+      "tertiary": {
+        "$type": "color",
+        "$value": "{color.gray.500}"
       }
     },
     "bg": {
@@ -66,6 +78,10 @@
           "$type": "color",
           "$value": "{color.purple.700}"
         }
+      },
+      "overlay": {
+        "$type": "color",
+        "$value": "{color.gray.900-alpha}"
       }
     },
     "border": {
@@ -94,6 +110,14 @@
       "disabled": {
         "$type": "color",
         "$value": "{color.gray.300}"
+      },
+      "error-subtle": {
+        "$type": "color",
+        "$value": "{color.red.200}"
+      },
+      "focus": {
+        "$type": "color",
+        "$value": "{color.purple.500}"
       }
     },
     "divider": {
@@ -114,6 +138,16 @@
       "success": {
         "$type": "color",
         "$value": "{color.green.500}"
+      }
+    },
+    "icon": {
+      "rating-active": {
+        "$type": "color",
+        "$value": "{color.yellow.500}"
+      },
+      "rating-inactive": {
+        "$type": "color",
+        "$value": "{color.gray.200}"
       }
     }
   }

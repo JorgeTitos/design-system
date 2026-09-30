@@ -7,7 +7,9 @@
 const cols = await figma.variables.getLocalVariableCollectionsAsync();
 const all = await figma.variables.getLocalVariablesAsync();
 const byId = Object.fromEntries(all.map((v) => [v.id, v]));
-const hex = (c) => '#' + [c.r, c.g, c.b].map((x) => Math.round(x * 255).toString(16).padStart(2, '0')).join('');
+const h2 = (x) => Math.round(x * 255).toString(16).padStart(2, '0');
+// Colores con transparencia se exportan como hex de 8 dígitos (#rrggbbaa)
+const hex = (c) => '#' + [c.r, c.g, c.b].map(h2).join('') + (c.a !== undefined && c.a < 1 ? h2(c.a) : '');
 
 // Colección de Figma + nombre de variable -> ruta del token
 const pathOf = (col, name) => {
@@ -46,4 +48,17 @@ for (const c of cols) {
     }
   }
 }
+// Sombras: los estilos de efecto "Shadow/*" se exportan como tokens DTCG de tipo shadow
+const effects = await figma.getLocalEffectStylesAsync();
+const shadow = {};
+for (const st of effects) {
+  if (!st.name.startsWith('Shadow/')) continue;
+  const key = st.name.slice('Shadow/'.length).toLowerCase();
+  const list = st.effects.filter((e) => e.type === 'DROP_SHADOW' || e.type === 'INNER_SHADOW').map((e) => ({
+    color: hex(e.color), offsetX: e.offset.x + 'px', offsetY: e.offset.y + 'px',
+    blur: e.radius + 'px', spread: (e.spread || 0) + 'px', ...(e.type === 'INNER_SHADOW' ? { inset: true } : {}),
+  }));
+  shadow[key] = { $type: 'shadow', $value: list.length === 1 ? list[0] : list, ...(st.description ? { $description: st.description } : {}) };
+}
+out.effects = { shadow };
 return out;

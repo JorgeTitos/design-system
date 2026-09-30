@@ -2,7 +2,7 @@
 // Se ejecuta con: npm run build
 import StyleDictionary from 'style-dictionary';
 
-const BASE = ['tokens/primitives.json', 'tokens/semantic.json', 'tokens/dimensions.json'];
+const BASE = ['tokens/primitives.json', 'tokens/semantic.json', 'tokens/dimensions.json', 'tokens/effects.json'];
 
 // Tablet y Mobile se envuelven en un media query para que la tipografía sea responsive.
 const BREAKPOINTS = {
@@ -10,6 +10,23 @@ const BREAKPOINTS = {
   tablet: '(max-width: 1024px)',
   mobile: '(max-width: 640px)',
 };
+
+// Sombras: igual que la transformación estándar, pero conservando "inset" en las sombras interiores
+StyleDictionary.registerTransform({
+  name: 'shadow/css/shorthand-inset',
+  type: 'value',
+  transitive: true,
+  filter: (t) => (t.$type ?? t.type) === 'shadow',
+  transform: (t) => {
+    const v = t.$value ?? t.value;
+    const one = (s) => typeof s === 'string' ? s
+      : [s.inset ? 'inset' : '', s.offsetX, s.offsetY, s.blur, s.spread, s.color].filter(Boolean).join(' ');
+    return Array.isArray(v) ? v.map(one).join(', ') : one(v);
+  },
+});
+const CSS_TRANSFORMS = StyleDictionary.hooks.transformGroups.css
+  .filter((t) => t !== 'shadow/css/shorthand')
+  .concat('shadow/css/shorthand-inset');
 
 StyleDictionary.registerFormat({
   name: 'css/responsive-variables',
@@ -30,7 +47,7 @@ const core = new StyleDictionary({
   usesDtcg: true,
   platforms: {
     css: {
-      transformGroup: 'css',
+      transforms: CSS_TRANSFORMS,
       buildPath: 'build/css/',
       files: [{ destination: 'tokens.css', format: 'css/variables', options: { outputReferences: true } }],
     },

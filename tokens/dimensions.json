@@ -73,6 +73,14 @@
     "full": {
       "$type": "dimension",
       "$value": "999px"
+    },
+    "xs": {
+      "$type": "dimension",
+      "$value": "2px"
+    },
+    "xl": {
+      "$type": "dimension",
+      "$value": "20px"
     }
   }
 }
