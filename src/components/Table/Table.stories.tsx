@@ -7,9 +7,9 @@ import { Button } from '../Button/Button';
 
 type Row = { id: number; client: string; project: string; hours: number; status: 'Activo' | 'Pausado' | 'Cerrado' };
 const data: Row[] = [
-  { id: 1, client: 'Tiiz', project: 'SaaS clínicas dentales', hours: 120, status: 'Activo' },
-  { id: 2, client: 'Mysore House', project: 'Web y comunidad', hours: 64, status: 'Activo' },
-  { id: 3, client: 'The Hero Camp', project: 'Migración a Framer', hours: 38, status: 'Pausado' },
+  { id: 1, client: 'Clínica Norte', project: 'App de citas', hours: 120, status: 'Activo' },
+  { id: 2, client: 'Estudio Alba', project: 'Web y comunidad', hours: 64, status: 'Activo' },
+  { id: 3, client: 'Grupo Atlas', project: 'Migración de web', hours: 38, status: 'Pausado' },
   { id: 4, client: 'Interno', project: 'Design system', hours: 22, status: 'Cerrado' },
 ];
 const tone = { Activo: 'success', Pausado: 'warning', Cerrado: 'error' } as const;
